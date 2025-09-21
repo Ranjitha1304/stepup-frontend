@@ -1,0 +1,180 @@
+/* General page setup */
+.home {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.banner-container {
+  width: 80%;
+  margin: auto;
+}
+
+/* ✅ Overview Section */
+.overview {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+.overview h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.overview p {
+  font-size: 17px;
+  line-height: 1.3;
+  font-weight: bold;
+}
+
+/* ✅ Categories Section */
+.categories {
+  text-align: center;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+.categories h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.category-grid {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  flex-wrap: wrap;
+}
+.category-card {
+  cursor: pointer;
+  width: 250px;
+  text-align: center;
+}
+.category-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+.category-card img:hover {
+  transform: scale(1.05);
+}
+.category-card h3 {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+.trending-heading {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 2rem 0;
+}
+
+.trending-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.trending-card {
+  flex: 1 1 calc(25% - 20px); /* 4 per row */
+  max-width: calc(25% - 20px);
+  text-align: center;
+}
+
+.image-box {
+  background: white;
+  padding: 10px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+  border-radius: 6px;
+}
+
+.image-box img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.product-name {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.product-sub {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.product-price {
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.offer-banner {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.offer-banner img {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  border-radius: 6px;
+}
+
+
+
+
+/*  Responsive Design */
+@media (min-width: 320px) and (max-width: 767px) {
+  .overview h2 {
+    font-size: 22px;
+  }
+  .overview p {
+    font-size: 14px;
+  }
+  .categories h2 {
+    font-size: 20px;
+  }
+  .category-card {
+    width: 90%;
+  }
+
+    .trending-card {
+    flex: 1 1 100%; /* 1 per row */
+    max-width: 100%;
+  }
+
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .category-card {
+    width: 45%;
+  }
+
+    .trending-card {
+    flex: 1 1 calc(50% - 20px); /* 2 per row */
+    max-width: calc(50% - 20px);
+  }
+
+}
+
+@media (min-width: 1024px) and (max-width: 1300px) {
+  .category-card {
+    width: 30%;
+  }
+
+    .trending-card {
+    flex: 1 1 calc(33.33% - 20px); /* 3 per row */
+    max-width: calc(33.33% - 20px);
+  }
+
+
+}

@@ -1,0 +1,39 @@
+.product-detail { max-width:1200px; margin:20px auto; padding:20px; }
+.detail-grid { display:flex; gap:30px; align-items:flex-start; }
+.images-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; flex:1; }
+.image-cell { background:#f3f3f3; padding:12px; border-radius:8px;  display:flex; align-items:center; justify-content:center; }
+.image-cell img { max-width:100%; max-height:100%; object-fit:contain; }
+
+.detail-right { width:380px; }
+.pd-name { font-weight:700; margin-bottom:6px; }
+.pd-sub { color:#444; margin-bottom:8px; }
+.pd-price { font-weight:700; margin-bottom:8px; }
+.rating .star { color:#ddd; }
+.rating .star.filled { color:#FFC107; }
+.pd-color .color-circles { display:flex; gap:10px; margin:8px 0; }
+.color-circle { width:28px; height:28px; border-radius:50%; border:2px solid transparent; cursor:pointer; }
+.color-circle.selected { border-color:#000; }
+.size-box { border:1px solid #ccc; padding:8px 10px; margin-right:8px; cursor:pointer; background:#fff; }
+.size-box.selected { background:#2F4F4F; color:white; }
+
+.pd-qty { margin-top:12px; display:flex; align-items:center; gap:12px; }
+.qty-controls {
+    background:#eee;
+}
+.qty-controls button { padding:6px 20px; background:#eee; border:none; cursor:pointer; }
+.pd-actions { margin-top:14px; display:flex; gap:10px; flex-direction: column;}
+.secure-image img, .size-help img { width:100%; margin-top:12px; border-radius:6px; }
+
+.features-chip { margin-top:10px; 
+    text-align:center;
+    display:flex; gap:8px; flex-direction:column; background:#f4f4f4; padding:10px; border-radius:8px; }
+.product-details-text { margin-top:35px; }
+.product-details-text h3 {
+    font-weight: bold;
+    margin: 30px;
+    margin-left: 0;
+}
+hr {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}

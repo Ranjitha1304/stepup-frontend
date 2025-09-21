@@ -1,0 +1,87 @@
+.subnavbar {
+  margin-top: 80px; /* equivalent to mt-20 */
+  background-color: white;
+}
+
+.subnavbar-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.subnavbar-header h1 {
+  font-size: 2.25rem; /* 4xl */
+  font-weight: 800; /* extrabold */
+  margin: 0;
+  color: black;
+}
+
+.subnavbar-links-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.subnav-hr {
+  height: 1px;
+  background-color: #ccc;
+  margin: 0;
+}
+
+.subnavbar-links {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 16px 0;
+  font-size: 1.2rem; /* 2xl */
+  font-weight: bold;
+}
+
+.subnavbar-link {
+  text-decoration: none;
+  color: black;
+}
+
+.subnavbar-link.active {
+  color: #fe4d4d; /* pale-red */
+}
+
+/* ====== Responsive Media Queries ====== */
+
+/* Mobile: 320px - 767px */
+@media (min-width: 320px) and (max-width: 767px) {
+  .subnavbar-header h1 {
+    font-size: 1.5rem;
+  }
+  .subnavbar-links {
+    flex-direction: column;
+    gap: 16px;
+    font-size: 1rem;
+    padding: 12px 0;
+  }
+}
+
+/* Tablet: 768px - 1023px */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .subnavbar-header h1 {
+    font-size: 2rem;
+  }
+  .subnavbar-links {
+    gap: 24px;
+    font-size: 1.1rem;
+    padding: 14px 0;
+  }
+}
+
+/* Desktop: 1024px - 1300px */
+@media (min-width: 1024px) and (max-width: 1300px) {
+  .subnavbar-header h1 {
+    font-size: 2.25rem;
+  }
+  .subnavbar-links {
+    gap: 28px;
+    font-size: 1.2rem;
+    padding: 16px 0;
+  }
+}

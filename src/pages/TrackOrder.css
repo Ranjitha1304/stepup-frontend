@@ -1,0 +1,105 @@
+.trackorder-container {
+  max-width: 500px;
+  margin: 40px auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 20px;
+  background: #fff;
+}
+
+.order-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.order-image {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.order-info {
+  flex: 1;
+  margin-left: 12px;
+}
+
+.order-title {
+  font-weight: bold;
+}
+
+.order-sub {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.order-number {
+  font-size: 0.85rem;
+  color: grey;
+}
+
+.timeline-box {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.timeline-step {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+
+.timeline-left {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.timeline-icon {
+  width: 32px;
+  height: 32px;
+  opacity: 0.3;
+}
+
+.timeline-icon.active {
+  opacity: 1;
+}
+
+.timeline-line {
+  width: 2px;
+  flex-grow: 1;
+  margin: 4px 0;
+}
+
+.timeline-line.solid {
+  background: #000;
+}
+
+.timeline-line.dotted {
+  border-left: 2px dotted #aaa;
+}
+
+.timeline-content {
+  padding-bottom: 20px;
+  color: grey;
+}
+
+.timeline-content.active {
+  color: black;
+}
+
+.timeline-label {
+  font-weight: 600;
+}
+
+.timeline-date,
+.timeline-note {
+  font-size: 0.85rem;
+  margin-top: 4px;
+  color: grey;
+}

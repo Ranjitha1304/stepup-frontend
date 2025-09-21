@@ -1,0 +1,46 @@
+/* Products page - grid + card styling */
+.products-page { padding: 28px 24px; max-width: 1200px; margin: 0 auto; }
+.products-topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.filters { padding:12px; border-bottom: 6px solid transparent; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+.sort-wrapper { position: relative; }
+.sort-btn { background:#2F4F4F; color:white; padding:8px 12px; border-radius:4px; }
+.sort-dropdown { position:absolute; right:0; top:40px; background:white; border:1px solid #ddd; box-shadow:0 6px 16px rgba(0,0,0,0.06); z-index:5; }
+.sort-dropdown div { padding:8px 12px; cursor:pointer; }
+.sort-dropdown div:hover { background:#f5f5f5; }
+
+/* grid 4 per row */
+.products-grid { display:flex; flex-wrap:wrap; gap:28px; }
+.product-card {
+  width: calc(25% - 21px);
+  background:white;
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.06);
+  transition: transform .12s, border .12s;
+}
+.product-card:hover { border:1px solid rgba(0,0,0,0.08); transform: translateY(-4px); }
+.product-image { background:#f3f3f3; padding:24px; display:flex; align-items:center; justify-content:center;  }
+.product-image img { max-width:100%; max-height:100%; object-fit:contain; }
+.product-body { padding:12px 14px; }
+.product-name { font-weight:700; margin-bottom:6px; }
+.product-sub { font-size:13px; color:#333; margin-bottom:6px; }
+.rating .star { color:#ddd; margin-right:4px; }
+.rating .star.filled { color:#FFC107; }
+.price { margin:8px 0; font-weight:600; }
+.color-row { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+.swatches { display:flex; gap:6px; }
+/* small swatch square */
+.swatch { width:14px; height:14px; border-radius:3px; border:1px solid rgba(0,0,0,0.08); cursor:pointer; }
+
+/* actions */
+.card-actions { display:flex; gap:10px; margin-top:10px; }
+.btn { margin-top: 0px;background:#2F4F4F; color:white; padding:8px 14px; border-radius:6px; border:none; cursor:pointer; }
+.btn-outline { background:transparent; border:1px solid #2F4F4F; color:#2F4F4F; padding:8px 14px; border-radius:6px; cursor:pointer; }
+
+/* responsive */
+@media (max-width:1024px) {
+  .product-card { width: calc(50% - 21px); } /* 2 per row */
+}
+@media (max-width:640px) {
+  .product-card { width: 100%; }
+}
